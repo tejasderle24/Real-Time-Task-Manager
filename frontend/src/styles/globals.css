@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #eef8ff;
+  --color-brand-500: #0f6fff;
+  --color-brand-700: #0847b8;
+  --color-surface: #f4f7fb;
+  --color-card: #ffffff;
+  --color-muted: #5b6473;
+  --color-border: #dde4ef;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(180deg, #eef5ff 0%, #f7f9fc 50%, #f4f7fb 100%);
+  color: #172033;
+}
